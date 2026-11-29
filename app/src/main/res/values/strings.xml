@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">PricePulse</string>
+    <string name="widget_description">Biggest recent price drops</string>
+</resources>
