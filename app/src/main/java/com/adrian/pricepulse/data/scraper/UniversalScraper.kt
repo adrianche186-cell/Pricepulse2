@@ -657,7 +657,7 @@ class UniversalScraper(
 
     private fun extractPriceFromText(doc: Document): PriceMatch? {
         val clean = doc.clone()
-        clean.select("body *").filter { excludedPrice(it) }.forEach { it.remove() }
+        clean.select("body *").toList().filter { excludedPrice(it) }.forEach { it.remove() }
         val fullText = clean.text()
         if (fullText.isBlank()) return null
 
